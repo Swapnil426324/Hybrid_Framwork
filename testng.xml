@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<listeners>
+		<listener class-name="com.jbk.listeners.MyListener"></listener>
+		<listener class-name="com.jbk.listeners.SetRetryListener"></listener>
+	</listeners>
+	
+	<test thread-count="3" name="LoginPage">
+		<classes>
+			<class name="com.jbk.test_cases.LoginTest" />
+		</classes>
+	</test>
+	
+	<test thread-count="3" name="DashboardPage">
+		<classes>
+			<class name="com.jbk.test_cases.DashboardTest" />
+		</classes>
+	</test>
+	
+	<test thread-count="3" name="UserPage">
+		<classes>
+			<class name="com.jbk.test_cases.UserTest" />
+		</classes>
+	</test>
+	
+	<test thread-count="3" name="AddUserPage">
+		<classes>
+			<class name="com.jbk.test_cases.AddUserTest" />
+		</classes>
+	</test>
+	
+	<test thread-count="3" name="RegisterPage">
+		<classes>
+			<class name="com.jbk.test_cases.RegisterTest" />
+		</classes>
+	</test>
+</suite> 
